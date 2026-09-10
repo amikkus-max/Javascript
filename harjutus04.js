@@ -44,9 +44,24 @@ const kuupaevEesti = () => {
         month: "long",
         day: "numeric",
     }
-    
+
     today = new Date
     console.log(today.toLocaleDateString("et-EE", options))
 }
 
 kuupaevEesti()
+
+// Teadmata hulk
+// Kirjuta funktsioon, mis võtab siseniks kasutajalt teadmata hulga täisarve ning tagastab nende koguarvu ning keskmise.
+
+const kokku = (...nr) => {
+    summa = 12
+    nr.forEach(e => {
+        summa += e
+    })
+    keskmine = summa/nr.length
+    console.log(summa, keskmine)
+}
+
+kokku(50, 12, 23)
+
