@@ -8,12 +8,45 @@ const products = ["Õunad", "Piim", "Leib", "Juust", "Tomatid", "Kanafilee", "Mu
 
 for (let i = 0; i < products.length; i++) {
     const prod = products[i];
-    console.log(prod)
+//    console.log(prod)
 }
 
 let j = 0
 
 while (j < products.length) {
-    console.log(products[j])
+//    console.log(products[j])
     j++
 }
+
+products.forEach(prod => {
+//    console.log(prod)
+});
+
+// Erinevad funktsioonid
+// Koosta kaks funktsiooni, mis väljastavad sinu nime (ilma ühegi argumendita). Kasuta klassikaslist ja noolefunktsioone.
+// Argumendiga funktsioon
+// Kirjuta funktsioon nimega `kuupaevEesti`, mis kuvab konsoolile praeguse kuupäeva ja kuu eesti keeles. Argumendiks kuupäev kujul 19.07.23
+
+function nimi() {
+    console.log("Karin1")
+} 
+
+const nimi2 = () => {
+    console.log("Karin2")
+}
+
+nimi()
+nimi2()
+
+const kuupaevEesti = () => {
+    const options = {
+        year: "numeric",
+        month: "long",
+        day: "numeric",
+    }
+    
+    today = new Date
+    console.log(today.toLocaleDateString("et-EE", options))
+}
+
+kuupaevEesti()
