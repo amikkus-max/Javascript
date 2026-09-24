@@ -19,13 +19,14 @@ ostukorvisisu() {
 },
 
 ostukorvisumma() {
-    const summa = document.querySelector("#summa")
+    const kokku = document.querySelector("#summa")
 
     summa = 0
     this.tooted.forEach(toode => {
         summa += (toode.hind * toode.kogus)
-        console.log("Ostukorvi ", toode.nimi, " kogu summa: ", summa)
+ //       console.log("Ostukorvi ", toode.nimi, " kogu summa: ", summa)
     })
+    kokku.innerHTML = `${Math.round(summa)}€`
 
 },
 
