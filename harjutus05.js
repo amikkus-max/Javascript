@@ -19,6 +19,8 @@ ostukorvisisu() {
 },
 
 ostukorvisumma() {
+    const summa = document.querySelector("#summa")
+
     summa = 0
     this.tooted.forEach(toode => {
         summa += (toode.hind * toode.kogus)
